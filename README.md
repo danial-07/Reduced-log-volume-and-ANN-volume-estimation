@@ -1,5 +1,7 @@
 # Data Challenge 04 — Reduced Log Volume and Volume Table
 
+**Author:** Daniyal Hussain · Universidade Federal de Minas Gerais (UFMG) · Forest Mensuration course
+
 ## Files
 
 | File | Purpose |
